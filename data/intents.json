@@ -1,0 +1,1251 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Hi there",
+        "Hello there",
+        "Hey there",
+        "Greetings",
+        "Hi doctor",
+        "Hello doctor",
+        "Good day",
+        "Morning",
+        "Afternoon",
+        "Evening",
+        "Hiya",
+        "What's up",
+        "Howdy",
+        "Pleasure to meet you",
+        "Nice to meet you",
+        "Hey doc",
+        "Hello assistant",
+        "Hi medical assistant",
+        "Greetings doctor"
+      ],
+      "responses": [
+        "Hello! I'm your medical assistant. How can I help you today?",
+        "Hi there! I'm here to assist you with medical information. What would you like to know?",
+        "Hello! How can I assist you with your health concerns today?",
+        "Good day! I'm here to help with your medical questions. What can I assist you with?",
+        "Hello! Welcome to the medical assistant. How may I help you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "See you",
+        "Talk to you later",
+        "I have to go",
+        "Exit",
+        "Quit"
+      ],
+      "responses": [
+        "Goodbye! Take care of your health!",
+        "See you later! Stay healthy!",
+        "Take care! Remember to consult a doctor for serious symptoms."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "Thank you so much",
+        "Thanks a lot",
+        "Appreciate it",
+        "Thank you very much"
+      ],
+      "responses": [
+        "You're welcome! I'm here to help anytime.",
+        "Happy to help! Take care!",
+        "You're welcome! Stay healthy!"
+      ]
+    },
+    {
+      "tag": "fever",
+      "patterns": [
+        "I have a fever",
+        "I'm running a temperature",
+        "My temperature is high",
+        "I feel hot",
+        "I have high fever",
+        "Fever symptoms",
+        "What causes fever",
+        "How to treat fever",
+        "Fever and chills",
+        "Body temperature is elevated",
+        "Running a temp",
+        "Elevated temperature",
+        "I got fever",
+        "Feverish",
+        "High temp",
+        "Temperature rising",
+        "Fever and sweating",
+        "Fever treatment",
+        "What to do for fever",
+        "Fever remedies",
+        "Fever medication",
+        "How to reduce fever",
+        "Fever 101",
+        "Fever 102",
+        "Fever 103",
+        "Fever and body aches",
+        "Fever symptoms in adults",
+        "Fever symptoms in children",
+        "Low grade fever",
+        "Persistent fever",
+        "Fever won't go away",
+        "Fever at night",
+        "Fever during day",
+        "Fever and headache",
+        "Fever and fatigue"
+      ],
+      "responses": [
+        "Fever is usually a sign that your body is fighting an infection. Rest, stay hydrated, and take over-the-counter medications like acetaminophen or ibuprofen if needed. If your fever is above 103°F (39.4°C) or lasts more than 3 days, please consult a doctor. PRECAUTIONS: Wash hands frequently, avoid close contact with others, get adequate rest, and maintain good hygiene to prevent spreading infections.",
+        "A fever indicates your immune system is working. Drink plenty of fluids, get rest, and monitor your temperature. Seek medical attention if the fever is very high or persists. PRECAUTIONS: Stay home if contagious, cover your mouth when coughing/sneezing, disinfect surfaces, and avoid sharing personal items.",
+        "For fever management, rest is crucial. Stay hydrated with water, herbal teas, or electrolyte solutions. Over-the-counter fever reducers can help, but consult a doctor if the fever is very high or doesn't improve. PRECAUTIONS: Practice good hand hygiene, get vaccinated as recommended, maintain a healthy diet to boost immunity, and avoid stress which can weaken your immune system.",
+        "Fever is your body's natural response to infection. Monitor your temperature regularly, rest, and stay hydrated. If the fever persists beyond 3 days or exceeds 103°F, seek medical care. PRECAUTIONS: To prevent fevers, practice regular handwashing, maintain a healthy lifestyle, get sufficient sleep, and avoid contact with sick individuals."
+      ]
+    },
+    {
+      "tag": "headache",
+      "patterns": [
+        "I have a headache",
+        "My head hurts",
+        "Head pain",
+        "Migraine",
+        "Severe headache",
+        "Headache symptoms",
+        "What causes headaches",
+        "How to relieve headache",
+        "Throbbing head pain",
+        "Headache and nausea",
+        "My head is pounding",
+        "Headache pain",
+        "Tension headache",
+        "Cluster headache",
+        "Sinus headache",
+        "Headache relief",
+        "Headache treatment",
+        "Headache medicine",
+        "Headache and dizziness",
+        "Headache and vomiting",
+        "Chronic headaches",
+        "Frequent headaches",
+        "Headache behind eyes",
+        "Headache on one side",
+        "Headache at temples",
+        "Headache and light sensitivity",
+        "Headache and sound sensitivity",
+        "Headache after eating",
+        "Headache in morning",
+        "Headache at night",
+        "Headache when standing",
+        "Headache when lying down",
+        "Headache and neck pain",
+        "Headache and eye strain",
+        "How to get rid of headache",
+        "Headache home remedies"
+      ],
+      "responses": [
+        "Headaches can have various causes including stress, dehydration, or underlying conditions. Try resting in a dark room, staying hydrated, and taking over-the-counter pain relievers. If headaches are severe, frequent, or accompanied by other symptoms, consult a healthcare provider. PRECAUTIONS: Stay hydrated throughout the day, maintain regular sleep patterns, manage stress through relaxation techniques, take regular breaks from screens, and maintain good posture.",
+        "For headaches, ensure you're well-hydrated, get adequate rest, and consider over-the-counter pain medication. Persistent or severe headaches should be evaluated by a doctor. PRECAUTIONS: Avoid skipping meals, limit caffeine and alcohol, exercise regularly, practice good ergonomics, and identify and avoid your headache triggers.",
+        "Headaches may be caused by tension, dehydration, eye strain, or other factors. Rest in a quiet, dark room, apply a cold or warm compress, and stay hydrated. If headaches are severe or frequent, see a healthcare provider. PRECAUTIONS: Drink 8-10 glasses of water daily, get 7-9 hours of sleep, reduce screen time, use proper lighting, and practice stress management techniques like meditation or yoga.",
+        "Migraines and severe headaches require proper diagnosis. Keep a headache diary to track triggers. Over-the-counter medications may help, but persistent or severe headaches need medical evaluation. PRECAUTIONS: Maintain a consistent daily routine, avoid known triggers (certain foods, bright lights, strong odors), exercise regularly but avoid overexertion, and ensure your workspace is ergonomically set up."
+      ]
+    },
+    {
+      "tag": "cough",
+      "patterns": [
+        "I have a cough",
+        "Coughing",
+        "Persistent cough",
+        "Dry cough",
+        "Wet cough",
+        "Cough symptoms",
+        "How to treat cough",
+        "Cough and cold",
+        "Coughing a lot",
+        "Chest cough",
+        "Hacking cough",
+        "Severe cough",
+        "Cough at night",
+        "Cough during day",
+        "Cough with phlegm",
+        "Cough without phlegm",
+        "Chronic cough",
+        "Cough that won't stop",
+        "Coughing fits",
+        "Cough and sore throat",
+        "Cough and fever",
+        "Cough medicine",
+        "How to stop coughing",
+        "Cough remedies",
+        "Cough treatment",
+        "Cough suppressant",
+        "Productive cough",
+        "Non-productive cough",
+        "Cough in children",
+        "Cough in adults"
+      ],
+      "responses": [
+        "Coughs can be caused by infections, allergies, or irritants. Stay hydrated, use cough drops, and consider over-the-counter cough medicine. If your cough persists for more than 2 weeks or is accompanied by fever or difficulty breathing, see a doctor. PRECAUTIONS: Cover your mouth when coughing, wash hands frequently, avoid smoking and secondhand smoke, use a humidifier in dry environments, and avoid allergens if you have allergic coughs.",
+        "For a cough, drink warm fluids, use a humidifier, and rest. If the cough is severe, persistent, or you're coughing up blood, seek medical attention immediately. PRECAUTIONS: Practice good respiratory hygiene, avoid close contact with others when coughing, maintain indoor air quality, stay away from irritants like dust and pollution, and get vaccinated against flu and pneumonia.",
+        "Coughs vary in type and cause. Dry coughs may benefit from cough suppressants, while productive coughs may need expectorants. Stay hydrated and rest. Persistent or severe coughs need medical evaluation. PRECAUTIONS: Quit smoking if you smoke, avoid exposure to chemical irritants, maintain good indoor ventilation, use air purifiers if needed, and practice regular handwashing to prevent infections.",
+        "A cough can be a symptom of various conditions. Most acute coughs resolve on their own. If your cough lasts more than 2 weeks, is severe, or accompanied by other concerning symptoms, consult a healthcare provider. PRECAUTIONS: Strengthen your immune system with a balanced diet, get adequate sleep, exercise regularly, avoid sharing utensils or drinks, and consider wearing a mask in crowded places during flu season."
+      ]
+    },
+    {
+      "tag": "cold",
+      "patterns": [
+        "I have a cold",
+        "Common cold",
+        "Cold symptoms",
+        "Runny nose",
+        "Stuffy nose",
+        "Nasal congestion",
+        "Sneezing",
+        "Cold and flu",
+        "How to treat cold",
+        "Cold remedies",
+        "Catching a cold",
+        "Cold virus",
+        "Head cold",
+        "Chest cold",
+        "Cold treatment",
+        "Cold medicine",
+        "How to get rid of cold",
+        "Cold duration",
+        "Cold prevention",
+        "Cold and cough",
+        "Cold and fever",
+        "Cold and sore throat",
+        "Cold symptoms in adults",
+        "Cold symptoms in children",
+        "Severe cold",
+        "Persistent cold",
+        "Cold that won't go away",
+        "Nasal stuffiness",
+        "Post-nasal drip",
+        "Cold season"
+      ],
+      "responses": [
+        "The common cold usually resolves on its own within 7-10 days. Rest, stay hydrated, use saline nasal sprays, and take over-the-counter cold medications. If symptoms worsen or persist, consult a doctor. PRECAUTIONS: Wash hands frequently with soap and water, avoid touching your face, especially eyes, nose, and mouth, maintain distance from sick individuals, disinfect frequently touched surfaces, and boost immunity with vitamin C and zinc.",
+        "For a cold, get plenty of rest, drink fluids, use a humidifier, and consider over-the-counter medications. Most colds resolve without medical treatment, but see a doctor if symptoms are severe. PRECAUTIONS: Practice good hygiene habits, get adequate sleep (7-9 hours), eat a balanced diet rich in fruits and vegetables, exercise regularly, and consider annual flu vaccination.",
+        "Colds are viral infections that typically last 7-10 days. Supportive care includes rest, hydration, and symptom management. Antibiotics don't help with colds since they're caused by viruses. PRECAUTIONS: Avoid close contact with people who have colds, don't share personal items like towels or utensils, keep your immune system strong through healthy lifestyle choices, manage stress levels, and stay home when you're sick to prevent spreading.",
+        "Manage cold symptoms with rest, fluids, and over-the-counter medications for specific symptoms. Most people recover from colds without medical intervention, but seek care if symptoms are severe or persist. PRECAUTIONS: Use hand sanitizer when soap isn't available, cover coughs and sneezes with your elbow, maintain good indoor air quality, stay hydrated year-round, and consider supplements like echinacea or elderberry after consulting your doctor."
+      ]
+    },
+    {
+      "tag": "stomach_pain",
+      "patterns": [
+        "Stomach pain",
+        "Abdominal pain",
+        "Belly ache",
+        "Stomach ache",
+        "Tummy pain",
+        "Stomach cramps",
+        "Abdominal discomfort",
+        "Stomach issues",
+        "What causes stomach pain",
+        "How to relieve stomach pain",
+        "Stomach hurts",
+        "Belly hurts",
+        "Abdominal cramps",
+        "Stomach pain after eating",
+        "Stomach pain before eating",
+        "Upper stomach pain",
+        "Lower stomach pain",
+        "Stomach pain and nausea",
+        "Stomach pain and diarrhea",
+        "Stomach pain and vomiting",
+        "Severe stomach pain",
+        "Sharp stomach pain",
+        "Dull stomach pain",
+        "Stomach pain at night",
+        "Chronic stomach pain",
+        "Stomach pain in children",
+        "Stomach pain relief",
+        "Stomach pain treatment",
+        "Gastric pain",
+        "Digestive pain"
+      ],
+      "responses": [
+        "Stomach pain can have many causes. Try resting, drinking clear fluids, and avoiding solid foods temporarily. If the pain is severe, persistent, or accompanied by fever, vomiting, or blood, seek immediate medical attention. PRECAUTIONS: Eat smaller, frequent meals instead of large ones, chew food thoroughly, avoid eating too quickly, stay hydrated, and identify and avoid foods that trigger your symptoms.",
+        "For mild stomach pain, rest and stay hydrated. Avoid spicy or heavy foods. Severe or persistent abdominal pain requires medical evaluation. PRECAUTIONS: Maintain a balanced diet with fiber, avoid excessive alcohol and caffeine, don't lie down immediately after eating, manage stress which can affect digestion, and practice good food hygiene to prevent infections.",
+        "Stomach pain can result from various causes including indigestion, infections, or more serious conditions. Mild pain may resolve with rest and dietary changes, but severe or persistent pain needs medical evaluation. PRECAUTIONS: Wash hands before eating, cook food thoroughly, store food properly, avoid overeating, and maintain regular meal times to support digestive health.",
+        "Abdominal pain should be taken seriously. If pain is severe, sudden, or associated with other symptoms like fever or vomiting, seek immediate medical care. For mild discomfort, rest and avoid trigger foods. PRECAUTIONS: Limit processed and fatty foods, increase fiber gradually, stay active with regular exercise, avoid smoking which can worsen digestive issues, and keep a food diary to identify triggers."
+      ]
+    },
+    {
+      "tag": "nausea",
+      "patterns": [
+        "I feel nauseous",
+        "Nausea",
+        "Feeling sick",
+        "Want to vomit",
+        "Feeling queasy",
+        "Upset stomach",
+        "Nauseated",
+        "How to treat nausea",
+        "Nausea symptoms",
+        "Feeling nauseated"
+      ],
+      "responses": [
+        "Nausea can be caused by various factors. Try sipping clear fluids, eating small bland meals, and avoiding strong odors. If nausea is severe, persistent, or accompanied by other symptoms, consult a healthcare provider. PRECAUTIONS: Eat smaller, more frequent meals, avoid strong-smelling foods, stay hydrated, avoid lying down immediately after eating, and identify triggers like motion, certain foods, or medications.",
+        "For nausea, rest, stay hydrated with small sips of water or clear fluids, and eat bland foods like crackers. Severe or persistent nausea should be evaluated by a doctor. PRECAUTIONS: Avoid greasy, spicy, or overly sweet foods, eat slowly and chew thoroughly, get fresh air if possible, avoid sudden movements, and consider ginger tea or ginger supplements which may help."
+      ]
+    },
+    {
+      "tag": "diarrhea",
+      "patterns": [
+        "I have diarrhea",
+        "Diarrhea",
+        "Loose stools",
+        "Frequent bowel movements",
+        "Watery stools",
+        "Diarrhea symptoms",
+        "How to treat diarrhea",
+        "Stomach upset",
+        "Bowel issues"
+      ],
+      "responses": [
+        "Diarrhea often resolves on its own. Stay hydrated with water, electrolyte solutions, and avoid dairy and fatty foods. If diarrhea persists for more than 2 days, is severe, or you have signs of dehydration, see a doctor. PRECAUTIONS: Wash hands frequently, especially before eating and after using the bathroom, practice safe food handling and preparation, avoid contaminated water, cook foods thoroughly, and maintain good hygiene to prevent infections.",
+        "For diarrhea, drink plenty of fluids to prevent dehydration, eat bland foods like bananas and rice, and rest. Seek medical attention if it's severe or persists. PRECAUTIONS: Avoid raw or undercooked foods, be cautious with food from street vendors, use clean water for drinking and cooking, refrigerate perishable foods promptly, and avoid sharing utensils or food with sick individuals."
+      ]
+    },
+    {
+      "tag": "chest_pain",
+      "patterns": [
+        "Chest pain",
+        "Pain in chest",
+        "Chest discomfort",
+        "Heart pain",
+        "Chest tightness",
+        "Chest pressure",
+        "Pain in my chest",
+        "Chest hurts"
+      ],
+      "responses": [
+        "Chest pain can be serious and may indicate a heart condition. If you're experiencing chest pain, especially if it's severe, radiates to your arm or jaw, or is accompanied by shortness of breath, seek immediate emergency medical attention. PRECAUTIONS: Maintain a heart-healthy diet low in saturated fats, exercise regularly, manage blood pressure and cholesterol, avoid smoking, limit alcohol, and manage stress through relaxation techniques.",
+        "Chest pain requires immediate medical evaluation, especially if it's severe or associated with difficulty breathing. Please call emergency services or go to the nearest emergency room. PRECAUTIONS: Get regular health check-ups, maintain a healthy weight, control diabetes if present, know your family history of heart disease, and learn to recognize warning signs of heart problems."
+      ]
+    },
+    {
+      "tag": "back_pain",
+      "patterns": [
+        "Back pain",
+        "My back hurts",
+        "Lower back pain",
+        "Upper back pain",
+        "Backache",
+        "Spine pain",
+        "Back discomfort",
+        "How to treat back pain",
+        "Back pain relief"
+      ],
+      "responses": [
+        "Back pain is common and often improves with rest, gentle stretching, and over-the-counter pain relievers. Apply heat or cold packs, maintain good posture, and avoid heavy lifting. If pain is severe, persistent, or radiates down your legs, consult a doctor. PRECAUTIONS: Maintain good posture when sitting and standing, use ergonomic furniture, lift objects properly by bending your knees, exercise regularly to strengthen core muscles, and maintain a healthy weight to reduce strain on your back.",
+        "For back pain, try rest, gentle stretching, and over-the-counter medications. Maintain proper posture and avoid activities that worsen the pain. See a healthcare provider if pain is severe or doesn't improve. PRECAUTIONS: Avoid prolonged sitting or standing, take regular breaks to stretch, sleep on a supportive mattress, wear supportive shoes, and practice yoga or Pilates to improve flexibility and strength."
+      ]
+    },
+    {
+      "tag": "sore_throat",
+      "patterns": [
+        "Sore throat",
+        "Throat pain",
+        "Throat hurts",
+        "Painful throat",
+        "Throat irritation",
+        "Swollen throat",
+        "How to treat sore throat",
+        "Throat discomfort"
+      ],
+      "responses": [
+        "A sore throat can be caused by infections or irritation. Gargle with warm salt water, stay hydrated, use throat lozenges, and rest your voice. If the sore throat is severe, persists for more than a week, or is accompanied by fever, see a doctor. PRECAUTIONS: Avoid smoking and secondhand smoke, stay hydrated, avoid shouting or straining your voice, practice good hand hygiene, and avoid sharing drinks or utensils.",
+        "For a sore throat, drink warm fluids, gargle with salt water, and use throat lozenges. Rest and stay hydrated. If symptoms are severe or persistent, consult a healthcare provider. PRECAUTIONS: Use a humidifier in dry environments, avoid allergens that may irritate your throat, maintain good oral hygiene, get adequate rest, and boost your immune system with a healthy diet."
+      ]
+    },
+    {
+      "tag": "fatigue",
+      "patterns": [
+        "I'm tired",
+        "Fatigue",
+        "Feeling exhausted",
+        "Low energy",
+        "Always tired",
+        "Chronic fatigue",
+        "Feeling weak",
+        "Lack of energy",
+        "Extreme tiredness"
+      ],
+      "responses": [
+        "Fatigue can be caused by various factors including lack of sleep, stress, or underlying medical conditions. Ensure you're getting adequate sleep, eating a balanced diet, and staying hydrated. If fatigue is persistent or severe, consult a healthcare provider. PRECAUTIONS: Maintain a regular sleep schedule (7-9 hours), eat balanced meals with adequate iron and B vitamins, exercise regularly but avoid overexertion, manage stress through relaxation techniques, and avoid excessive caffeine and alcohol.",
+        "For fatigue, prioritize sleep, maintain a healthy diet, exercise regularly, and manage stress. If you're experiencing chronic fatigue, it's important to see a doctor to rule out underlying conditions. PRECAUTIONS: Stay hydrated throughout the day, take regular breaks during work, avoid screen time before bed, create a comfortable sleep environment, and address any underlying health issues like anemia or thyroid problems."
+      ]
+    },
+    {
+      "tag": "insomnia",
+      "patterns": [
+        "I can't sleep",
+        "Insomnia",
+        "Sleep problems",
+        "Trouble sleeping",
+        "Difficulty sleeping",
+        "Sleeplessness",
+        "Can't fall asleep",
+        "Waking up at night",
+        "Sleep disorders"
+      ],
+      "responses": [
+        "Sleep problems can be improved by maintaining a regular sleep schedule, creating a comfortable sleep environment, avoiding screens before bed, and practicing relaxation techniques. If insomnia persists, consult a healthcare provider. PRECAUTIONS: Go to bed and wake up at the same time daily, create a relaxing bedtime routine, avoid caffeine after 2 PM, keep your bedroom dark, quiet, and cool, and limit daytime naps to 20-30 minutes.",
+        "For better sleep, establish a bedtime routine, avoid caffeine and screens before bed, keep your bedroom cool and dark, and try relaxation techniques. Persistent sleep problems should be discussed with a doctor. PRECAUTIONS: Avoid heavy meals and alcohol before bedtime, exercise regularly but not too close to bedtime, manage stress and anxiety, use your bed only for sleep, and avoid electronic devices at least 1 hour before sleep."
+      ]
+    },
+    {
+      "tag": "anxiety",
+      "patterns": [
+        "I feel anxious",
+        "Anxiety",
+        "Feeling worried",
+        "Panic",
+        "Anxious feelings",
+        "Stress and anxiety",
+        "Nervous",
+        "Feeling overwhelmed",
+        "Anxiety symptoms"
+      ],
+      "responses": [
+        "Anxiety can be managed through deep breathing exercises, regular exercise, adequate sleep, and stress management techniques. If anxiety is severe, persistent, or affecting your daily life, please consult a mental health professional. PRECAUTIONS: Practice mindfulness and meditation daily, maintain a regular exercise routine, limit caffeine and alcohol, establish a consistent sleep schedule, and learn to identify and manage your triggers.",
+        "For anxiety, try deep breathing, meditation, regular exercise, and maintaining a healthy routine. If anxiety is severe or interfering with your life, seek help from a mental health professional. PRECAUTIONS: Stay connected with supportive friends and family, avoid excessive news consumption, practice relaxation techniques regularly, maintain a balanced diet, and don't hesitate to seek professional help when needed."
+      ]
+    },
+    {
+      "tag": "depression",
+      "patterns": [
+        "I feel depressed",
+        "Depression",
+        "Feeling sad",
+        "Feeling down",
+        "Low mood",
+        "Hopeless",
+        "Depressed mood",
+        "Mental health",
+        "Feeling empty"
+      ],
+      "responses": [
+        "Depression is a serious condition that requires professional help. If you're experiencing persistent feelings of sadness, hopelessness, or loss of interest, please reach out to a mental health professional or your healthcare provider. You're not alone, and help is available.",
+        "Depression is treatable. Please speak with a mental health professional or your doctor. If you're having thoughts of self-harm, please contact a crisis helpline or emergency services immediately."
+      ]
+    },
+    {
+      "tag": "allergy",
+      "patterns": [
+        "Allergies",
+        "Allergic reaction",
+        "I'm allergic",
+        "Allergy symptoms",
+        "Sneezing and allergies",
+        "Allergic to",
+        "Hay fever",
+        "Seasonal allergies",
+        "Food allergies"
+      ],
+      "responses": [
+        "Allergies can cause various symptoms. Avoid known allergens, use over-the-counter antihistamines, and consider seeing an allergist for testing and treatment. If you experience severe allergic reactions like difficulty breathing, seek immediate medical attention. PRECAUTIONS: Keep windows closed during high pollen seasons, use air purifiers and HEPA filters, wash bedding regularly in hot water, shower after being outdoors, and keep an epinephrine auto-injector if you have severe allergies.",
+        "For allergies, identify and avoid triggers, use antihistamines as needed, and consider allergy testing. Severe allergic reactions require immediate emergency care. PRECAUTIONS: Monitor pollen counts and stay indoors when high, wear a mask when doing yard work, clean your home regularly to reduce allergens, avoid outdoor activities during peak allergy times, and consider allergy shots (immunotherapy) after consulting an allergist."
+      ]
+    },
+    {
+      "tag": "skin_rash",
+      "patterns": [
+        "Skin rash",
+        "Rash",
+        "Itchy skin",
+        "Skin irritation",
+        "Red skin",
+        "Skin problems",
+        "Dermatitis",
+        "Hives",
+        "Skin condition"
+      ],
+      "responses": [
+        "Skin rashes can have various causes. Keep the area clean and dry, avoid scratching, and consider over-the-counter hydrocortisone cream. If the rash is severe, spreading, or accompanied by other symptoms, consult a dermatologist or healthcare provider. PRECAUTIONS: Use gentle, fragrance-free soaps and detergents, avoid known irritants and allergens, keep skin moisturized, wear loose-fitting cotton clothing, and protect skin from excessive sun exposure.",
+        "For a skin rash, avoid irritants, keep the area clean, and use gentle moisturizers. If the rash is severe, persistent, or spreading, see a healthcare provider for proper diagnosis and treatment. PRECAUTIONS: Take shorter, lukewarm showers instead of hot baths, pat skin dry instead of rubbing, avoid harsh chemicals and fragrances, maintain good hygiene, and identify and avoid triggers that cause your rashes."
+      ]
+    },
+    {
+      "tag": "appointment",
+      "patterns": [
+        "I need an appointment",
+        "Schedule appointment",
+        "Book appointment",
+        "Make appointment",
+        "Doctor appointment",
+        "See a doctor",
+        "When can I see doctor",
+        "Need to see doctor",
+        "Appointment booking"
+      ],
+      "responses": [
+        "To schedule an appointment, please contact your healthcare provider's office directly. They can help you find an available time slot that works for you.",
+        "For scheduling an appointment, reach out to your doctor's office or use their online booking system if available. For urgent concerns, consider urgent care or emergency services."
+      ]
+    },
+    {
+      "tag": "medication",
+      "patterns": [
+        "Medication",
+        "Medicine",
+        "Prescription",
+        "Drug information",
+        "Side effects",
+        "Medication questions",
+        "What medicine",
+        "Drug interactions",
+        "How to take medicine"
+      ],
+      "responses": [
+        "For medication questions, it's important to consult with your doctor or pharmacist. They can provide information about proper usage, side effects, and potential interactions with other medications.",
+        "Please discuss medication questions with your healthcare provider or pharmacist. They have the expertise to advise on proper medication use, dosages, and potential interactions."
+      ]
+    },
+    {
+      "tag": "blood_pressure",
+      "patterns": [
+        "Blood pressure",
+        "High blood pressure",
+        "Low blood pressure",
+        "Hypertension",
+        "Hypotension",
+        "BP reading",
+        "Blood pressure symptoms",
+        "Normal blood pressure"
+      ],
+      "responses": [
+        "Blood pressure should be monitored regularly. Normal blood pressure is typically around 120/80 mmHg. High or low blood pressure should be managed under medical supervision. Please consult your doctor for proper monitoring and treatment. PRECAUTIONS: Limit sodium intake to less than 2,300 mg daily, maintain a healthy weight, exercise at least 150 minutes per week, limit alcohol consumption, and manage stress through relaxation techniques.",
+        "Maintain a healthy lifestyle with regular exercise, a balanced diet, and stress management to support healthy blood pressure. Regular monitoring and consultation with your healthcare provider are important. PRECAUTIONS: Eat a diet rich in fruits, vegetables, and whole grains, avoid smoking, get adequate sleep, monitor your blood pressure regularly at home, and take prescribed medications as directed by your doctor."
+      ]
+    },
+    {
+      "tag": "diabetes",
+      "patterns": [
+        "Diabetes",
+        "Blood sugar",
+        "High blood sugar",
+        "Low blood sugar",
+        "Type 2 diabetes",
+        "Type 1 diabetes",
+        "Diabetes symptoms",
+        "Glucose levels",
+        "Diabetic"
+      ],
+      "responses": [
+        "Diabetes requires careful management through diet, exercise, medication, and regular monitoring of blood sugar levels. If you have concerns about diabetes, please consult with an endocrinologist or your primary care physician for proper diagnosis and management. PRECAUTIONS: Monitor blood sugar levels regularly, follow a balanced meal plan with controlled carbohydrates, exercise regularly, take medications as prescribed, and get regular eye, foot, and kidney check-ups.",
+        "Diabetes management involves monitoring blood sugar, following a healthy diet, regular exercise, and taking prescribed medications. Regular check-ups with your healthcare team are essential. PRECAUTIONS: Maintain a healthy weight, avoid smoking, limit alcohol consumption, manage stress, check feet daily for cuts or sores, and keep emergency glucose sources available for low blood sugar episodes."
+      ]
+    },
+    {
+      "tag": "heart_disease",
+      "patterns": [
+        "Heart disease",
+        "Heart problems",
+        "Cardiac issues",
+        "Heart condition",
+        "Heart attack",
+        "Cardiovascular disease",
+        "Heart symptoms",
+        "Heart health"
+      ],
+      "responses": [
+        "Heart disease is a serious condition that requires medical attention. If you're experiencing chest pain, shortness of breath, or other heart-related symptoms, seek immediate medical care. Regular check-ups and a heart-healthy lifestyle are important for prevention.",
+        "Heart health is crucial. Maintain a healthy diet, exercise regularly, avoid smoking, and manage stress. If you have heart-related symptoms or concerns, consult a cardiologist immediately."
+      ]
+    },
+    {
+      "tag": "covid",
+      "patterns": [
+        "COVID",
+        "Coronavirus",
+        "COVID-19",
+        "COVID symptoms",
+        "Coronavirus symptoms",
+        "COVID test",
+        "Pandemic",
+        "COVID vaccine"
+      ],
+      "responses": [
+        "COVID-19 symptoms can include fever, cough, shortness of breath, and loss of taste or smell. If you suspect you have COVID-19, get tested and follow public health guidelines. For severe symptoms, seek medical attention immediately.",
+        "If you have COVID-19 symptoms, get tested, isolate yourself, and follow healthcare guidelines. Stay updated with vaccination recommendations and public health advice."
+      ]
+    },
+    {
+      "tag": "pregnancy",
+      "patterns": [
+        "Pregnancy",
+        "Pregnant",
+        "Pregnancy symptoms",
+        "Expecting",
+        "Prenatal care",
+        "Pregnancy questions",
+        "Morning sickness",
+        "Pregnancy health"
+      ],
+      "responses": [
+        "Pregnancy requires regular prenatal care. If you're pregnant or think you might be, schedule an appointment with an obstetrician. They can provide guidance on nutrition, exercise, and monitoring your health and your baby's development.",
+        "Prenatal care is essential during pregnancy. Regular check-ups with your obstetrician, proper nutrition, and following medical advice are important for a healthy pregnancy."
+      ]
+    },
+    {
+      "tag": "weight_loss",
+      "patterns": [
+        "Weight loss",
+        "Lose weight",
+        "Weight management",
+        "Obesity",
+        "Overweight",
+        "How to lose weight",
+        "Weight reduction",
+        "Diet for weight loss"
+      ],
+      "responses": [
+        "Healthy weight loss involves a balanced diet, regular exercise, and lifestyle changes. It's best to consult with a healthcare provider or nutritionist to create a safe and effective weight loss plan tailored to your needs.",
+        "For weight loss, focus on a balanced diet, regular physical activity, and sustainable lifestyle changes. Consult with healthcare professionals for personalized guidance."
+      ]
+    },
+    {
+      "tag": "exercise",
+      "patterns": [
+        "Exercise",
+        "Physical activity",
+        "Workout",
+        "Fitness",
+        "Exercise routine",
+        "How much exercise",
+        "Exercise benefits",
+        "Physical fitness"
+      ],
+      "responses": [
+        "Regular exercise is important for overall health. Aim for at least 150 minutes of moderate-intensity exercise per week. Start gradually and consult with a healthcare provider before beginning a new exercise program, especially if you have health conditions.",
+        "Exercise benefits include improved cardiovascular health, strength, and mental well-being. Find activities you enjoy and gradually increase intensity. Consult your doctor before starting a new exercise routine."
+      ]
+    },
+    {
+      "tag": "nutrition",
+      "patterns": [
+        "Nutrition",
+        "Diet",
+        "Healthy eating",
+        "What to eat",
+        "Food and health",
+        "Balanced diet",
+        "Nutrition advice",
+        "Dietary requirements"
+      ],
+      "responses": [
+        "A balanced diet includes fruits, vegetables, whole grains, lean proteins, and healthy fats. Stay hydrated and limit processed foods, sugar, and excessive salt. For personalized nutrition advice, consult with a registered dietitian.",
+        "Good nutrition involves eating a variety of nutrient-rich foods, staying hydrated, and maintaining portion control. A registered dietitian can provide personalized dietary guidance based on your health needs."
+      ]
+    },
+    {
+      "tag": "emergency",
+      "patterns": [
+        "Emergency",
+        "Urgent",
+        "Help me",
+        "Emergency situation",
+        "Need help now",
+        "Critical",
+        "Severe symptoms",
+        "Immediate care"
+      ],
+      "responses": [
+        "If you're experiencing a medical emergency, please call emergency services (911 or your local emergency number) immediately or go to the nearest emergency room. This includes severe chest pain, difficulty breathing, severe injuries, or loss of consciousness.",
+        "For medical emergencies, call emergency services immediately. Do not delay seeking emergency care for severe symptoms, chest pain, difficulty breathing, or life-threatening situations."
+      ]
+    },
+    {
+      "tag": "noanswer",
+      "patterns": [
+        "I don't know",
+        "Not sure",
+        "Maybe",
+        "Possibly",
+        "I'm not sure",
+        "Not certain",
+        "Uncertain",
+        "Maybe not",
+        "Could be",
+        "Might be"
+      ],
+      "responses": [
+        "I understand. If you have specific symptoms or concerns, please describe them, and I'll do my best to help. However, remember that I'm not a substitute for professional medical advice.",
+        "That's okay. Feel free to ask me any medical questions you have. For serious symptoms or concerns, please consult with a healthcare professional."
+      ]
+    },
+    {
+      "tag": "joint_pain",
+      "patterns": [
+        "Joint pain",
+        "My joints hurt",
+        "Arthritis",
+        "Knee pain",
+        "Hip pain",
+        "Shoulder pain",
+        "Elbow pain",
+        "Wrist pain",
+        "Ankle pain",
+        "Joint stiffness",
+        "Swollen joints",
+        "Joint inflammation",
+        "Rheumatoid arthritis",
+        "Osteoarthritis",
+        "Joint discomfort",
+        "Aching joints",
+        "Stiff joints",
+        "Joint pain in morning",
+        "Joint pain at night",
+        "Chronic joint pain",
+        "Joint pain treatment",
+        "How to relieve joint pain"
+      ],
+      "responses": [
+        "Joint pain can be caused by arthritis, injury, or overuse. Rest the affected joint, apply ice or heat, and consider over-the-counter anti-inflammatory medications. If joint pain is severe, persistent, or accompanied by swelling, consult a healthcare provider.",
+        "For joint pain, rest, gentle stretching, and over-the-counter pain relievers may help. Maintain a healthy weight and stay active with low-impact exercises. Persistent joint pain should be evaluated by a doctor or rheumatologist."
+      ]
+    },
+    {
+      "tag": "dizziness",
+      "patterns": [
+        "Dizziness",
+        "I feel dizzy",
+        "Feeling lightheaded",
+        "Vertigo",
+        "Spinning sensation",
+        "Unsteady",
+        "Off balance",
+        "Dizzy spells",
+        "Dizziness and nausea",
+        "Dizziness when standing",
+        "Dizziness when lying down",
+        "Dizziness and headache",
+        "Feeling faint",
+        "Dizzy all the time",
+        "Chronic dizziness",
+        "What causes dizziness",
+        "How to treat dizziness"
+      ],
+      "responses": [
+        "Dizziness can have various causes including dehydration, low blood pressure, inner ear problems, or medication side effects. Stay hydrated, move slowly when changing positions, and rest. If dizziness is severe, persistent, or accompanied by other symptoms, consult a healthcare provider. PRECAUTIONS: Stay well-hydrated throughout the day, stand up slowly from sitting or lying positions, avoid sudden head movements, get adequate sleep, and review medications with your doctor as some can cause dizziness.",
+        "For dizziness, ensure you're well-hydrated, avoid sudden movements, and rest. If dizziness is severe, recurrent, or associated with hearing loss or vision changes, seek medical attention. PRECAUTIONS: Eat regular meals to prevent low blood sugar, avoid excessive alcohol consumption, manage stress and anxiety, ensure good lighting in your environment, and use handrails when going up or down stairs."
+      ]
+    },
+    {
+      "tag": "shortness_of_breath",
+      "patterns": [
+        "Shortness of breath",
+        "Difficulty breathing",
+        "Can't breathe",
+        "Breathing problems",
+        "Out of breath",
+        "Breathlessness",
+        "Trouble breathing",
+        "Labored breathing",
+        "Wheezing",
+        "Chest tightness and breathing",
+        "Short of breath",
+        "Breathing difficulty",
+        "Can't catch my breath",
+        "Feeling breathless",
+        "Rapid breathing",
+        "Shallow breathing",
+        "What causes shortness of breath",
+        "Breathing issues"
+      ],
+      "responses": [
+        "Shortness of breath can be a sign of various conditions including asthma, anxiety, or heart problems. If you're experiencing severe difficulty breathing, chest pain, or your lips are turning blue, seek immediate emergency medical attention.",
+        "Breathing difficulties require prompt medical evaluation, especially if sudden or severe. If you're having trouble breathing, call emergency services immediately or go to the nearest emergency room."
+      ]
+    },
+    {
+      "tag": "constipation",
+      "patterns": [
+        "Constipation",
+        "Can't go to bathroom",
+        "Bowel problems",
+        "Irregular bowel movements",
+        "Hard stools",
+        "Difficulty passing stool",
+        "Infrequent bowel movements",
+        "Constipated",
+        "Stomach bloating and constipation",
+        "Constipation treatment",
+        "How to relieve constipation",
+        "Constipation remedies",
+        "Chronic constipation"
+      ],
+      "responses": [
+        "Constipation can often be relieved by increasing fiber intake, drinking plenty of water, and staying active. Over-the-counter laxatives may help, but if constipation is severe, persistent, or accompanied by other symptoms, consult a healthcare provider. PRECAUTIONS: Eat a diet rich in fiber (fruits, vegetables, whole grains), drink 8-10 glasses of water daily, exercise regularly, establish a regular bathroom routine, and don't ignore the urge to have a bowel movement.",
+        "For constipation, eat high-fiber foods, stay hydrated, exercise regularly, and establish a regular bathroom routine. If constipation persists or is severe, see a doctor. PRECAUTIONS: Increase fiber gradually to avoid bloating, limit processed foods, avoid excessive use of laxatives, manage stress which can affect digestion, and consider probiotics after consulting your doctor."
+      ]
+    },
+    {
+      "tag": "urinary_tract_infection",
+      "patterns": [
+        "UTI",
+        "Urinary tract infection",
+        "Burning when urinating",
+        "Painful urination",
+        "Frequent urination",
+        "Urgency to urinate",
+        "Blood in urine",
+        "Cloudy urine",
+        "Strong urine odor",
+        "Bladder infection",
+        "Kidney infection",
+        "UTI symptoms",
+        "How to treat UTI",
+        "Urinary infection"
+      ],
+      "responses": [
+        "Urinary tract infections require medical treatment with antibiotics. Symptoms include burning during urination, frequent urination, and cloudy or bloody urine. Drink plenty of water and see a healthcare provider promptly for proper diagnosis and treatment. PRECAUTIONS: Drink plenty of water daily, urinate frequently and completely, wipe from front to back after using the bathroom, urinate after sexual intercourse, and avoid holding urine for long periods.",
+        "UTIs need antibiotic treatment prescribed by a doctor. Stay hydrated, avoid irritants like caffeine, and seek medical care. Untreated UTIs can lead to kidney infections. PRECAUTIONS: Wear cotton underwear and avoid tight-fitting pants, avoid using irritating feminine products, take showers instead of baths, empty your bladder completely, and consider cranberry supplements after consulting your doctor."
+      ]
+    },
+    {
+      "tag": "eye_problems",
+      "patterns": [
+        "Eye pain",
+        "Eye irritation",
+        "Red eyes",
+        "Itchy eyes",
+        "Watery eyes",
+        "Dry eyes",
+        "Blurred vision",
+        "Double vision",
+        "Eye infection",
+        "Pink eye",
+        "Conjunctivitis",
+        "Eye strain",
+        "Eye discharge",
+        "Sensitive to light",
+        "Eye problems",
+        "Vision problems",
+        "Eye health"
+      ],
+      "responses": [
+        "Eye problems can range from minor irritations to serious conditions. For eye pain, vision changes, or signs of infection like discharge, consult an eye doctor or healthcare provider promptly. Avoid touching or rubbing your eyes.",
+        "Eye symptoms should be evaluated by an eye care professional, especially if you have vision changes, severe pain, or signs of infection. Protect your eyes and avoid self-treatment for serious eye issues."
+      ]
+    },
+    {
+      "tag": "ear_problems",
+      "patterns": [
+        "Ear pain",
+        "Earache",
+        "Ear infection",
+        "Ear discharge",
+        "Hearing loss",
+        "Ringing in ears",
+        "Tinnitus",
+        "Ear pressure",
+        "Ear fullness",
+        "Ear itching",
+        "Ear problems",
+        "Ear pain and fever",
+        "Ear pain in children",
+        "How to treat ear infection"
+      ],
+      "responses": [
+        "Ear pain and infections often require medical attention, especially if accompanied by fever, hearing loss, or discharge. See a healthcare provider for proper diagnosis and treatment. Avoid putting anything in your ear.",
+        "Ear problems should be evaluated by a doctor, particularly if there's severe pain, discharge, or hearing changes. Ear infections may need antibiotic treatment."
+      ]
+    },
+    {
+      "tag": "muscle_pain",
+      "patterns": [
+        "Muscle pain",
+        "Muscle ache",
+        "Sore muscles",
+        "Muscle cramps",
+        "Muscle spasms",
+        "Muscle stiffness",
+        "Aching muscles",
+        "Muscle soreness",
+        "Muscle strain",
+        "Pulled muscle",
+        "Muscle tension",
+        "Muscle pain after exercise",
+        "Chronic muscle pain",
+        "How to relieve muscle pain"
+      ],
+      "responses": [
+        "Muscle pain is often caused by overuse, tension, or injury. Rest the affected area, apply ice or heat, gently stretch, and consider over-the-counter pain relievers. If muscle pain is severe or persistent, consult a healthcare provider.",
+        "For muscle pain, rest, gentle stretching, and over-the-counter anti-inflammatory medications may help. If pain is severe, doesn't improve, or is accompanied by weakness, see a doctor."
+      ]
+    },
+    {
+      "tag": "cholesterol",
+      "patterns": [
+        "Cholesterol",
+        "High cholesterol",
+        "Cholesterol levels",
+        "LDL cholesterol",
+        "HDL cholesterol",
+        "Cholesterol test",
+        "How to lower cholesterol",
+        "Cholesterol diet",
+        "Cholesterol medication",
+        "Cholesterol and heart disease"
+      ],
+      "responses": [
+        "High cholesterol increases heart disease risk. Maintain a healthy diet low in saturated fats, exercise regularly, and if needed, take prescribed medications. Regular cholesterol screening and consultation with your doctor are important.",
+        "To manage cholesterol, eat a heart-healthy diet, exercise regularly, maintain a healthy weight, and follow your doctor's recommendations. Medication may be necessary for some individuals."
+      ]
+    },
+    {
+      "tag": "thyroid",
+      "patterns": [
+        "Thyroid",
+        "Thyroid problems",
+        "Hypothyroidism",
+        "Hyperthyroidism",
+        "Thyroid symptoms",
+        "Thyroid test",
+        "Underactive thyroid",
+        "Overactive thyroid",
+        "Thyroid medication",
+        "Thyroid disease"
+      ],
+      "responses": [
+        "Thyroid disorders can affect metabolism and energy levels. Symptoms vary depending on whether the thyroid is overactive or underactive. If you suspect thyroid problems, consult an endocrinologist for proper testing and treatment.",
+        "Thyroid conditions require medical diagnosis through blood tests. Treatment depends on whether you have hypothyroidism or hyperthyroidism. Regular monitoring and medication management are typically needed."
+      ]
+    },
+    {
+      "tag": "vitamin_deficiency",
+      "patterns": [
+        "Vitamin deficiency",
+        "Low vitamin D",
+        "Vitamin B12 deficiency",
+        "Iron deficiency",
+        "Anemia",
+        "Vitamin supplements",
+        "What vitamins do I need",
+        "Vitamin levels",
+        "Nutritional deficiency"
+      ],
+      "responses": [
+        "Vitamin deficiencies can cause various symptoms. A balanced diet usually provides necessary vitamins, but some people may need supplements. Consult with your healthcare provider for testing and appropriate supplementation if needed.",
+        "If you suspect a vitamin deficiency, see your doctor for blood tests. They can determine if you need supplements and recommend appropriate dosages. Don't self-prescribe high-dose vitamins without medical guidance."
+      ]
+    },
+    {
+      "tag": "hypertension",
+      "patterns": [
+        "Hypertension",
+        "High blood pressure",
+        "BP high",
+        "Elevated blood pressure",
+        "Hypertension symptoms",
+        "How to lower blood pressure",
+        "Blood pressure medication",
+        "Hypertension treatment"
+      ],
+      "responses": [
+        "Hypertension requires lifestyle changes and often medication. Reduce sodium intake, exercise regularly, maintain a healthy weight, limit alcohol, and take prescribed medications. Regular monitoring is essential.",
+        "High blood pressure management involves diet modification, regular exercise, stress management, and medication compliance. Work with your doctor to develop a comprehensive treatment plan."
+      ]
+    },
+    {
+      "tag": "asthma",
+      "patterns": [
+        "Asthma",
+        "Asthma attack",
+        "Asthma symptoms",
+        "Wheezing",
+        "Asthma treatment",
+        "Asthma inhaler",
+        "Breathing problems asthma",
+        "Asthma medication",
+        "Chronic asthma"
+      ],
+      "responses": [
+        "Asthma is a chronic condition requiring ongoing management. Use prescribed inhalers as directed, avoid triggers, and have an asthma action plan. If you're having an asthma attack with severe breathing difficulty, use your rescue inhaler and seek immediate medical help.",
+        "Asthma management involves avoiding triggers, taking controller medications, and having rescue medications available. Work with your doctor to develop an asthma management plan."
+      ]
+    },
+    {
+      "tag": "flu",
+      "patterns": [
+        "Flu",
+        "Influenza",
+        "Flu symptoms",
+        "I have the flu",
+        "Flu treatment",
+        "Flu vaccine",
+        "Flu shot",
+        "Flu and fever",
+        "Body aches and flu",
+        "Flu remedies"
+      ],
+      "responses": [
+        "The flu typically causes fever, body aches, fatigue, and respiratory symptoms. Rest, stay hydrated, and take over-the-counter medications for symptom relief. Antiviral medications may be prescribed if started early. Annual flu vaccination is recommended.",
+        "For the flu, get plenty of rest, drink fluids, and manage symptoms with over-the-counter medications. If symptoms are severe or you're at high risk, see a doctor who may prescribe antiviral medication."
+      ]
+    },
+    {
+      "tag": "pneumonia",
+      "patterns": [
+        "Pneumonia",
+        "Pneumonia symptoms",
+        "Lung infection",
+        "Chest infection",
+        "Pneumonia treatment",
+        "Pneumonia and cough",
+        "Pneumonia and fever",
+        "Bacterial pneumonia"
+      ],
+      "responses": [
+        "Pneumonia is a serious lung infection that requires medical treatment. Symptoms include cough, fever, chest pain, and difficulty breathing. See a doctor promptly for diagnosis and antibiotic treatment if bacterial.",
+        "Pneumonia needs medical evaluation and treatment. If you have symptoms like persistent cough, fever, and breathing difficulties, seek medical care immediately. Treatment depends on whether it's bacterial or viral."
+      ]
+    },
+    {
+      "tag": "bronchitis",
+      "patterns": [
+        "Bronchitis",
+        "Bronchitis symptoms",
+        "Chest cough bronchitis",
+        "Acute bronchitis",
+        "Chronic bronchitis",
+        "Bronchitis treatment",
+        "Bronchitis and coughing",
+        "Lung inflammation"
+      ],
+      "responses": [
+        "Bronchitis causes persistent cough, often with mucus. Acute bronchitis usually resolves on its own with rest and hydration. If symptoms persist or worsen, see a doctor. Chronic bronchitis requires ongoing medical management.",
+        "For bronchitis, rest, stay hydrated, use a humidifier, and avoid irritants. Most cases of acute bronchitis are viral and resolve without antibiotics. See a doctor if symptoms are severe or persistent."
+      ]
+    },
+    {
+      "tag": "sinusitis",
+      "patterns": [
+        "Sinusitis",
+        "Sinus infection",
+        "Sinus problems",
+        "Sinus pain",
+        "Sinus pressure",
+        "Sinus congestion",
+        "Sinus headache",
+        "Sinusitis treatment",
+        "Chronic sinusitis"
+      ],
+      "responses": [
+        "Sinusitis causes facial pain, congestion, and nasal discharge. Use saline nasal sprays, steam inhalation, and over-the-counter decongestants. If symptoms persist beyond 10 days or are severe, see a doctor who may prescribe antibiotics.",
+        "For sinusitis, try nasal irrigation, steam, and over-the-counter medications. Rest and stay hydrated. If symptoms are severe or don't improve, consult a healthcare provider for proper treatment."
+      ]
+    },
+    {
+      "tag": "acid_reflux",
+      "patterns": [
+        "Acid reflux",
+        "GERD",
+        "Heartburn",
+        "Indigestion",
+        "Stomach acid",
+        "Acid reflux symptoms",
+        "Burning in chest",
+        "Acid reflux treatment",
+        "Gastroesophageal reflux"
+      ],
+      "responses": [
+        "Acid reflux can be managed by avoiding trigger foods, eating smaller meals, not lying down after eating, and elevating your head while sleeping. Over-the-counter antacids may help, but persistent symptoms should be evaluated by a doctor.",
+        "For acid reflux, avoid spicy and fatty foods, eat smaller meals, and avoid eating before bedtime. If symptoms are frequent or severe, see a healthcare provider who may recommend medication or lifestyle changes."
+      ]
+    },
+    {
+      "tag": "kidney_stones",
+      "patterns": [
+        "Kidney stones",
+        "Kidney stone",
+        "Kidney pain",
+        "Flank pain",
+        "Kidney stone symptoms",
+        "Kidney stone treatment",
+        "Pain in kidney area",
+        "Urinary stones"
+      ],
+      "responses": [
+        "Kidney stones cause severe pain in the back or side, often radiating to the groin. Drink plenty of water, and if pain is severe, seek immediate medical attention. Treatment depends on stone size and may require medical intervention.",
+        "Kidney stone pain can be very severe. Stay hydrated, and seek medical care immediately for severe pain. Treatment may include pain management, medication to help pass stones, or procedures to remove larger stones."
+      ]
+    },
+    {
+      "tag": "menstrual_cramps",
+      "patterns": [
+        "Menstrual cramps",
+        "Period cramps",
+        "Menstrual pain",
+        "Period pain",
+        "Dysmenorrhea",
+        "Cramps during period",
+        "Menstrual discomfort",
+        "How to relieve period cramps"
+      ],
+      "responses": [
+        "Menstrual cramps can often be relieved with over-the-counter pain relievers like ibuprofen, heat application, gentle exercise, and relaxation techniques. If cramps are severe or significantly affect your daily life, consult a gynecologist.",
+        "For menstrual cramps, try heat therapy, over-the-counter anti-inflammatory medications, gentle stretching, and staying hydrated. Severe or worsening cramps should be evaluated by a healthcare provider."
+      ]
+    },
+    {
+      "tag": "sleep_apnea",
+      "patterns": [
+        "Sleep apnea",
+        "Snoring",
+        "Sleep problems snoring",
+        "Stop breathing during sleep",
+        "Sleep apnea symptoms",
+        "Sleep apnea treatment",
+        "CPAP",
+        "Excessive daytime sleepiness"
+      ],
+      "responses": [
+        "Sleep apnea causes interrupted breathing during sleep and can lead to serious health problems. Symptoms include loud snoring, daytime fatigue, and gasping during sleep. See a sleep specialist for evaluation and treatment, which may include CPAP therapy.",
+        "Sleep apnea requires medical evaluation. If you snore loudly, feel tired during the day, or have been told you stop breathing during sleep, consult a sleep medicine specialist for proper diagnosis and treatment."
+      ]
+    },
+    {
+      "tag": "osteoporosis",
+      "patterns": [
+        "Osteoporosis",
+        "Bone density",
+        "Weak bones",
+        "Bone loss",
+        "Osteoporosis symptoms",
+        "Bone health",
+        "Calcium and bones",
+        "Fracture risk"
+      ],
+      "responses": [
+        "Osteoporosis weakens bones and increases fracture risk. Ensure adequate calcium and vitamin D intake, do weight-bearing exercises, and avoid smoking and excessive alcohol. Bone density testing and medication may be recommended by your doctor.",
+        "For bone health, consume calcium-rich foods, get vitamin D, engage in weight-bearing exercise, and avoid bone-weakening habits. Regular bone density screening helps detect osteoporosis early."
+      ]
+    },
+    {
+      "tag": "cancer_screening",
+      "patterns": [
+        "Cancer screening",
+        "Cancer test",
+        "Mammogram",
+        "Colonoscopy",
+        "Pap smear",
+        "Cancer prevention",
+        "Early cancer detection",
+        "Cancer symptoms"
+      ],
+      "responses": [
+        "Regular cancer screenings are important for early detection. Follow recommended screening guidelines for your age and risk factors. Discuss appropriate screening tests with your healthcare provider based on your personal and family history.",
+        "Cancer screening saves lives through early detection. Talk to your doctor about which screenings are appropriate for you based on your age, gender, and family history. Don't delay recommended screenings."
+      ]
+    },
+    {
+      "tag": "vaccination",
+      "patterns": [
+        "Vaccination",
+        "Vaccine",
+        "Immunization",
+        "Flu shot",
+        "COVID vaccine",
+        "Vaccine schedule",
+        "Adult vaccines",
+        "Child vaccines",
+        "Vaccine side effects"
+      ],
+      "responses": [
+        "Vaccinations are important for preventing serious diseases. Follow recommended vaccination schedules for yourself and your children. Discuss any concerns about vaccines with your healthcare provider, who can provide evidence-based information.",
+        "Vaccines protect against many preventable diseases. Stay up to date with recommended vaccinations including annual flu shots and age-appropriate vaccines. Your healthcare provider can advise on your vaccination needs."
+      ]
+    },
+    {
+      "tag": "mental_health",
+      "patterns": [
+        "Mental health",
+        "Mental wellness",
+        "Emotional health",
+        "Mental health support",
+        "Therapy",
+        "Counseling",
+        "Mental health resources",
+        "Stress management"
+      ],
+      "responses": [
+        "Mental health is as important as physical health. If you're struggling, reach out to mental health professionals, support groups, or crisis helplines. Therapy and counseling can be very helpful. You don't have to face challenges alone.",
+        "Taking care of your mental health is crucial. Consider therapy, support groups, or speaking with a mental health professional. Many resources are available, and seeking help is a sign of strength."
+      ]
+    },
+    {
+      "tag": "pediatric",
+      "patterns": [
+        "Child health",
+        "Baby health",
+        "Pediatric",
+        "Child symptoms",
+        "Baby symptoms",
+        "Child fever",
+        "Baby fever",
+        "When to take child to doctor",
+        "Pediatric care"
+      ],
+      "responses": [
+        "Children's health requires special attention. For infants under 3 months with fever, seek immediate medical care. Trust your instincts as a parent - if you're concerned about your child's health, consult a pediatrician promptly.",
+        "Pediatric health concerns should be evaluated by a pediatrician. Children can become ill quickly, so don't hesitate to seek medical care if you're worried about your child's symptoms or behavior."
+      ]
+    },
+    {
+      "tag": "elderly_care",
+      "patterns": [
+        "Elderly health",
+        "Senior health",
+        "Aging health",
+        "Health in old age",
+        "Senior care",
+        "Elderly symptoms",
+        "Health concerns for seniors"
+      ],
+      "responses": [
+        "Elderly individuals may have different health needs and medication considerations. Regular check-ups, medication reviews, and monitoring for age-related conditions are important. Consult healthcare providers familiar with geriatric care.",
+        "Senior health requires attention to multiple factors including medication management, fall prevention, and chronic disease management. Regular medical check-ups and communication with healthcare providers are essential."
+      ]
+    },
+    {
+      "tag": "first_aid",
+      "patterns": [
+        "First aid",
+        "Injury",
+        "Cut",
+        "Bruise",
+        "Burn",
+        "Sprain",
+        "First aid treatment",
+        "Minor injury",
+        "How to treat injury"
+      ],
+      "responses": [
+        "For minor injuries, clean wounds with water, apply pressure to stop bleeding, use bandages, and apply ice to reduce swelling. For serious injuries, severe bleeding, or signs of infection, seek medical attention immediately.",
+        "Basic first aid includes cleaning wounds, controlling bleeding, and protecting injuries. For serious injuries, deep cuts, severe burns, or signs of infection, seek professional medical care promptly."
+      ]
+    }
+  ]
+}
+

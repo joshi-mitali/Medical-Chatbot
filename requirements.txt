@@ -1,0 +1,6 @@
+streamlit==1.*
+numpy
+nltk
+tensorflow
+scikit-learn
+gensim
